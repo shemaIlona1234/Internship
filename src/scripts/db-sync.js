@@ -10,7 +10,7 @@ const syncDatabase = async () => {
         console.log("Database connection established successfully");
         await createUserTable();
         await sequelize.sync({ alter: true, logging: false });
-        await seedUsers(),
+        await seedUsers();
         console.log("Database synced successfully 🔥🔥🔥🔥🔥🔥");
         process.exit(0);
     } catch (error) {
